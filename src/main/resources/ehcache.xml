@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config
+        xmlns="http://www.ehcache.org/v3"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+            http://www.ehcache.org/v3
+            https://www.ehcache.org/schema/ehcache-core-3.10.xsd">
+
+    <!-- ✅ Cache for Student entity -->
+    <cache alias="org.example.Student">
+        <heap unit="entries">1000</heap>
+        <expiry>
+            <ttl unit="minutes">10</ttl>
+        </expiry>
+    </cache>
+
+    <!-- ✅ Cache for query results -->
+    <cache alias="default-query-results-region">
+        <heap unit="entries">200</heap>
+        <expiry>
+            <ttl unit="minutes">5</ttl>
+        </expiry>
+    </cache>
+
+</config>
+
